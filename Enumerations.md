@@ -34,3 +34,10 @@ public class EnumScript : MonoBehaviour
     }
 }
 ```
+
+Sources:
+
+https://forum.unity.com/threads/enums-in-unity-c.49065/
+https://www.studica.com/blog/unity-tutorial-how-to-use-enums
+https://unity3d.com/es/learn/tutorials/topics/scripting/enumerations
+https://learn.unity.com/tutorial/enumerations#5c8a6ee6edbc2a067d47537b
