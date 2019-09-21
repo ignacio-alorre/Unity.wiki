@@ -8,7 +8,7 @@ RightClick in Hierarchy -> UI -> Canvas
 
 3. Drag and Drop Image from ```Assets``` to ```Image (Script).Source Image``` in the ```Inspector```
 
-<img src="/ignacio-alorre/Unity/blob/master/_Images/Tutorials/gg1.png" alt="gg1" width="400"/>
+<img src="/ignacio-alorre/Unity/blob/master/_Images/Tutorials/gg1.png" alt="gg1" width="300"/>
 
 4. To Make the Image fit the whole Canvas:
 
