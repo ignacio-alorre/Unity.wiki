@@ -21,7 +21,7 @@ This game is a clone of Plants vs Zombies, learnt from a Udemy course.
 * [12- Spawning Defenders with Mouse Click](https://github.com/ignacio-alorre/Unity/wiki/12.-Spawning-Defenders-with-Mouse-Click)
 * [13- Create Defender Selection UI](https://github.com/ignacio-alorre/Unity/wiki/13.-Create-Defender-Selection-UI)
 
-### <u>Game Dinamics</u>
+### <u>Game Dynamics</u>
 * [14- Resource System](https://github.com/ignacio-alorre/Unity/wiki/14.-Resource-System)
 * [15- Check Attackers in the same Defender Line and Changing Animation State by code](https://github.com/ignacio-alorre/Unity/wiki/15.-Check-Attackers-in-the-same-Defender-Line-and-Changing-Animation-State-by-code)
 * [16- Making the Attackers Attack and Damage defenders](https://github.com/ignacio-alorre/Unity/wiki/16.-Making-the-Attackers-Attack-and-Damage-defenders)
