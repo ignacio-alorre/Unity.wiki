@@ -6,7 +6,7 @@
 * [3- Set Up Background Playspace](https://github.com/ignacio-alorre/Unity/wiki/3.-Set-Up-Background-Playspace)
 * [4- World Space Canvas Mode](https://github.com/ignacio-alorre/Unity/wiki/4.-World-Space-Canvas-Mode)
 
-### <u>1.2 2D Animation</u>
+### <u>1.2 Animation 2D</u>
 * [5- Intro To Animation](https://github.com/ignacio-alorre/Unity/wiki/5.-Intro-To-Animation)
 * [6- Animator Controller & Animation Transition](https://github.com/ignacio-alorre/Unity/wiki/6.-Animator-Controller-&-Animation-Transition)
 * [7- Keyframe Animation & Animation Events](https://github.com/ignacio-alorre/Unity/wiki/7.-Keyframe-Animation-&-Animation-Events)
@@ -19,7 +19,7 @@
 * [12- Spawning Defenders with Mouse Click](https://github.com/ignacio-alorre/Unity/wiki/12.-Spawning-Defenders-with-Mouse-Click)
 * [13- Create Defender Selection UI](https://github.com/ignacio-alorre/Unity/wiki/13.-Create-Defender-Selection-UI)
 
-### <u>1.4 Game Dinamics</u>
+### <u>1.4 Game Dynamics</u>
 * [14- Resource System](https://github.com/ignacio-alorre/Unity/wiki/14.-Resource-System)
 * [15- Check Attackers in the same Defender Line and Changing Animation State by code](https://github.com/ignacio-alorre/Unity/wiki/15.-Check-Attackers-in-the-same-Defender-Line-and-Changing-Animation-State-by-code)
 * [16- Making the Attackers Attack and Damage defenders](https://github.com/ignacio-alorre/Unity/wiki/16.-Making-the-Attackers-Attack-and-Damage-defenders)
