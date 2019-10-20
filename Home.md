@@ -8,7 +8,7 @@ This game is a clone of Plants vs Zombies, learnt from a Udemy course.
 * [3- Set Up Background Playspace](https://github.com/ignacio-alorre/Unity/wiki/3.-Set-Up-Background-Playspace)
 * [4- World Space Canvas Mode](https://github.com/ignacio-alorre/Unity/wiki/4.-World-Space-Canvas-Mode)
 
-### <u>2D Animation</u>
+### <u>Animation 2D</u>
 * [5- Intro To Animation](https://github.com/ignacio-alorre/Unity/wiki/5.-Intro-To-Animation)
 * [6- Animator Controller & Animation Transition](https://github.com/ignacio-alorre/Unity/wiki/6.-Animator-Controller-&-Animation-Transition)
 * [7- Keyframe Animation & Animation Events](https://github.com/ignacio-alorre/Unity/wiki/7.-Keyframe-Animation-&-Animation-Events)
