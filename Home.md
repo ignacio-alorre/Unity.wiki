@@ -1,4 +1,4 @@
-## Glich Garden [2D]
+#1- Glich Garden [2D]
 
 This game is a clone of Plants vs Zombies, learnt from a Udemy course.
 
