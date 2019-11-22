@@ -2,10 +2,10 @@
 
 We want that ```CubeEditor``` is dependent on ```Waypoint``` but not other way around, so removing ```CubeEditor``` from our scene, once we have built the map will not impact the scene when playing.
 
-**1.** In ```CubeEditor``` we will convert the ```gridSize``` into a constant, to avoid cubes of different sizes.
-**2.** Move the span logic from ```CubeEditor``` to ```WayPoint```
-**3.** We want ```CubeEditor``` to depend on ```Waypoint```, so we will add the tag ```[RequireComponent(typeof(Waypoint))]````
-**4.** ```CubeEditor``` will look for ```WayPoint``` at the very begining of its execution. That is in its ```Awake()``` method.
+* **1.** In ```CubeEditor``` we will convert the ```gridSize``` into a constant, to avoid cubes of different sizes.
+* **2.** Move the span logic from ```CubeEditor``` to ```WayPoint```
+* **3.** We want ```CubeEditor``` to depend on ```Waypoint```, so we will add the tag ```[RequireComponent(typeof(Waypoint))]````
+* **4.** ```CubeEditor``` will look for ```WayPoint``` at the very begining of its execution. That is in its ```Awake()``` method.
 
 Final state of ```WayPoint``` script:
 
