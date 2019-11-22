@@ -84,3 +84,54 @@ public class CubeEditor : MonoBehaviour
     }
 }
 ```
+
+**<u>Dictionary Data Structure</u>**
+
+**What are dictionaries**
+
+* Think of them like the index of a book
+* Keys (words) link to value (pages)
+* The keys must be unique, and are usually simple
+* The values can be more complex types
+* The lookup is very fast from key to value
+* The lookup is much slower from value to key
+
+**Use dictionaries when...**
+
+* You have simple values that have meaning in their value, such as the position of a waypoint
+* This meaningful value must be unique, for example one waypoint per grid position
+* You want to associate this unique value with some other value, such as the block at that position
+
+We are going to use a Dictionary to store all existing **```Waypoints```** in the scene:
+
+```C#
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class PathFinder : MonoBehaviour
+{
+    Dictionary<Vector2Int, Waypoint> grid = new Dictionary<Vector2Int, Waypoint>();
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        LoadBlocks();    
+    }
+
+    private void LoadBlocks()
+    {
+        // Look for all the Waypoints in the scene
+        var waypoints = FindObjectsOfType<Waypoint>();
+        foreach(Waypoint waypoint in waypoints)
+        {
+            //Avoid duplicates in the dictionary
+            var gridPos = waypoint.GetGridPos();
+            // Add each waypoint to the grid
+            if(!grid.ContainsKey(gridPos))
+                grid.Add(gridPos, waypoint);
+        }
+    }
+}
+```
+
