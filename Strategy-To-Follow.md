@@ -151,53 +151,53 @@ https://www.worldairlineawards.com/worlds-best-first-class-airlines-2019/
 
 **<u>World’s Best First Class Airlines 2019</u>**
 
-* 1 Singapore Airlines
-* 2 Lufthansa 
-* 3 Air France 
-* 4 Etihad Airways 
-* 5 Qatar Airways 
-* 6 Emirates 
-* 7 ANA All Nippon Airways 
-* 8 Swiss International Air Lines 
-* 9 Qantas Airways 
-* 10 Oman Air 
+* 1- Singapore Airlines
+* 2- Lufthansa 
+* 3- Air France 
+* 4- Etihad Airways 
+* 5- Qatar Airways 
+* 6- Emirates 
+* 7- ANA All Nippon Airways 
+* 8- Swiss International Air Lines 
+* 9- Qantas Airways 
+* 10- Oman Air 
 
 **<u>Best First Class Comfort Amenities 2019</u>**
 
-* 1 Air France
-* 2 Singapore Airlines
-* 3 Lufthansa
-* 4 Emirates
-* 5 Etihad Airways
-* 6 Qatar Airways
-* 7 Qantas Airways
-* 8 British Airways
-* 9 ANA All Nippon Airways
-* 10 Oman Air
+* 1- Air France
+* 2- Singapore Airlines
+* 3- Lufthansa
+* 4- Emirates
+* 5- Etihad Airways
+* 6- Qatar Airways
+* 7- Qantas Airways
+* 8- British Airways
+* 9- ANA All Nippon Airways
+* 10- Oman Air
 
 **<u>World's Best Business Class Airlines 2019</u>**
 
-* 1 Qatar Airways
-* 2 ANA All Nippon Airways
-* 3 Singapore Airlines
-* 4 Emirates
-* 5 Qantas Airways
-* 6 Hainan Airlines
-* 7 Thai Airways
-* 8 Etihad Airways
-* 9 Cathay Pacific Airways
-* 10 Garuda Indonesia
+* 1- Qatar Airways
+* 2- ANA All Nippon Airways
+* 3- Singapore Airlines
+* 4- Emirates
+* 5- Qantas Airways
+* 6- Hainan Airlines
+* 7- Thai Airways
+* 8- Etihad Airways
+* 9- Cathay Pacific Airways
+* 10- Garuda Indonesia
 
 **<u>Best Business Class Comfort Amenities 2019</u>**
 
-* 1 Hainan Airlines
-* 2 Qatar Airways
-* 3 British Airways
-* 4 EVA Air
-* 5 Oman Air
-* 6 Qantas Airways
-* 7 Emirates
-* 8 United Airlines
-* 9 Lufthansa
-* 10 Philippine Airlines
+* 1- Hainan Airlines
+* 2- Qatar Airways
+* 3- British Airways
+* 4- EVA Air
+* 5- Oman Air
+* 6- Qantas Airways
+* 7- Emirates
+* 8- United Airlines
+* 9- Lufthansa
+* 10- Philippine Airlines
 
