@@ -207,3 +207,33 @@ Ancillary in Airlines
 https://www.diggintravel.com/become-airline-ancillary-revenue-leader/
 
 
+////////////////////////////////////////////////////////////////////////////////777
+
+Comparative between devices:
+
+https://www.niora.net/en/p/magic_leap_one
+
+Hay que centrarse en los siguientes temas:
+* Como cargar contenido
+* Durabilidad de la bateria
+* 
+
+**Pros of Magic Leap One**
+
+* **Advanced technology**. Mixed reality offers its user a truly unique experience of immersion in a world where objects of the virtual world are superimposed on a familiar interior.
+* **Individual optics**. The headset can be optimized for each user when it is ordered in accordance with the features of the person's vision.
+* **A stand-alone device**. The device does not require connection to the PC and base stations, and the processor unit (Lightpack) can be carried in your pocket or belt. It is a mobile hybrid of completely stand-alone Hololens or Oculus Go and WMR devices working from the laptop behind your back.
+* **There are no hidden costs**. A user does not need a powerful PC or a large room for the game. Everything is already in the kit. It has even its own OS.
+* **Light weight and convenience**. It is one of the lightest and ergonomic AR and VR devices.
+
+**Cons of Magic Leap One**
+
+* **A high price**. At the beginning of sales, the Creators Edition version costs 2,295 USD. It is cheaper than Development Suite from Hololens, but it is still not affordable for a mass buyer.
+* **Not very impressive graphics**. Since the advent of mixed reality devices two years have passed, but the first users were not impressed with the quality of Magic Leap objects despite active marketing and a great advertising campaign.
+* **It cannot be used with your own glasses**. The distance between the display and the user's eyes is too small and the headset is firmly and tightly set on the nose bridge, so you will either need to use contact lenses or to wait for the opportunity to order the built-in optics from Magic Leap.
+* **Few applications and games**. The headset was just launched recently and it uses its own OS, so at first you'll have to use pre-installed programs.
+* **There are no memory card slots**. Despite the minicomputer that you always need to carry in your pocket, there is no room for additional memory in it which in the future with the growth in the number of applications can be a problem.
+
+Hololens: https://www.niora.net/en/p/microsoft_hololens
+However, it is an anlysis of the old ones.
+
